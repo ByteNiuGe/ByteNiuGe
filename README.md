@@ -33,9 +33,6 @@
 | 🗄️ 数据治理 | SQL 查询优化、数据核查与问题闭环 |
 | 🌐 网络运维 | 医院网络、终端与外设运维保障 |
 
-## 📈 我的 GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ByteNiuGe&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
